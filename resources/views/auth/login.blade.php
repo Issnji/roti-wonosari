@@ -59,13 +59,21 @@
                                     placeholder="••••••••" required>
                             </div>
 
+                            <div class="card-body p-4 text-center">
+                                <p class="text-muted mb-4">Atau</p>
+                                <p class="text-muted mb-4">Gunakan akun Google Anda untuk login</p>
+                                <a href="{{ route('google.redirect') }}"class="btn btn-outline-dark w-100 d-flex align-items-center justify-content-center gap-2 py-2">
+                                    <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"width="20" alt="Google">
+                                    Login dengan Google
+                                </a>
+                            </div>
                             <div class="form-check mb-4">
                                 <input type="checkbox" name="remember" id="remember" class="form-check-input">
                                 <label for="remember" class="form-check-label">
                                     Ingat saya
                                 </label>
                             </div>
-
+                            
                             <button type="submit" class="btn btn-roti-primary w-100">
                                 Masuk
                             </button>

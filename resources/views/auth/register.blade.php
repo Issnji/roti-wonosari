@@ -78,6 +78,14 @@
                                 Daftar Sekarang
                             </button>
                         </form>
+                        <div class="card-body p-4 text-center">
+                            <p class="text-muted mb-4">Atau</p>
+                            <p class="text-muted mb-4">Gunakan akun Google Anda untuk login</p>
+                            <a href="{{ route('google.redirect') }}"class="btn btn-outline-dark w-100 d-flex align-items-center justify-content-center gap-2 py-2">
+                                <img src="https://www.gstatic.com/firebasejs/ui/2.0.0/images/auth/google.svg"width="20" alt="Google">
+                                Login dengan Google
+                            </a>
+                        </div>
 
                         <!-- Footer Link -->
                         <p class="mt-4 mb-0 text-center text-muted small">
